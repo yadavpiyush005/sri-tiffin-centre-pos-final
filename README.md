@@ -1,0 +1,1 @@
+# Sri Tiffin Centre POS\n\nRun:\n npm install\n npm run dev\nBuild:\n npm run build
